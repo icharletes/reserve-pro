@@ -12,16 +12,16 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@astrojs/node": "^11.1.14",
+    "@astrojs/node": "^11.1.15",
     "@astrojs/vue": "^7.1.6",
     "@reservepro/contracts": "workspace:^",
-    "astro": "^7.4.13",
-    "vue": "^3.5.45"
+    "astro": "^7.4.14",
+    "vue": "^3.5.47"
   },
   "devDependencies": {
     "@types/node": "22",
     "typescript": "5.9.3",
-    "vitest": "^5.1.1",
-    "vue-tsc": "^3.3.14"
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.0"
   }
 }
